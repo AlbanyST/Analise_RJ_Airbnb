@@ -1,4 +1,4 @@
-Análise de Dados do Airbnb - Rio de Janeiro 🏖️
+Análise de Dados do Airbnb - Rio de Janeiro 
 
 Este projeto faz parte do meu primeiro semestre em Ciência de Dados. Analisei a base de dados do Inside Airbnb para entender o mercado imobiliário na cidade.
 
