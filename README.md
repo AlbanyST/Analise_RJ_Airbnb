@@ -12,3 +12,6 @@ O que foi feito:
 2. Filtro de Outliers: Remoção de valores irreais (diárias acima de R$15,000) para não distorcer a média.
 3. Análise de Popularidade: Ranking dos 10 bairros com mais anúncios.
 4. Análise de Preços: Comparação do preço médio das diárias entre os bairros.
+
+---
+*Projeto acadêmico para fins de estudo e portfólio.*
